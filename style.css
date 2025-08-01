@@ -1,0 +1,400 @@
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            list-style: none;
+            font-family: sans-serif;
+        }
+            .hero{
+            min-height: 100vh;
+            background: url(./images/game_back.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+             nav{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            width: 98%;
+            margin: auto;
+            padding: 8px 0;
+            border-bottom: 2px solid #fff;
+        }
+            .logo{
+            width: 180px;
+        }
+           nav ul{
+            display: flex;
+            align-items: center;
+        }
+           nav ul li{
+            margin: 0 20px;
+        }
+            nav ul li a{
+            font-size: 15px;
+            color: #fff;
+            text-transform: uppercase;
+        }
+             nav ul li a:hover{
+            color: #f40b5a;
+            border-bottom: 2px solid #f40b5a;
+        }
+            nav button{
+            padding: 11px 35px;
+            border: 2px solid #fff;
+            background: transparent;
+            border-radius :2rem;
+            font-size: 15px;
+            font-weight: 600;
+            color: #fff;
+            cursor: pointer;
+            transition: .3s;
+        }
+           nav button:hover{
+            border-color: #f40b5a;
+            color: #f40b5a;
+            box-shadow: 0 0 20px #f40b5a;
+            scale: .8;
+        }
+            .content{
+            position: absolute;
+            top: 35%;
+            left: 90px;
+        }
+            h2{
+            color: #fff;
+            font-size: 52px;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+            h2 span{
+            color: #f40b5a;
+        }
+           p{
+            font-size: 11px ;
+            margin-top: 10px;
+            color: #fff;
+        }
+        .content button{
+            margin-top: 30px;
+            padding: 12px 45px;
+            background: #fff;
+            border: none;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 2rem;
+            transition: .3s;
+        }
+          .content button:hover{
+            scale: .8;
+        }
+          .content button.know_more{
+            border: 2px solid #fff;
+            color: #fff;
+            background: transparent;
+            margin-left: 25px;
+        }
+          .content button.know_more:hover{
+            border-color: #f40b5a;
+            color: #f40b5a;
+            box-shadow: 0 0 30px #f40b5a;
+            scale: 1.1;
+        }
+          .games {
+          display: flex;
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 20px;
+          margin-top: 40px;
+          padding: 0 20px;
+        }
+
+         .games img {
+          width: 100px; /* 👈 Smaller-medium size */
+          height: auto;
+          border: 2px solid #fff;
+          border-radius: 0.5rem;
+          transition: transform 0.3s ease;
+        }
+
+          .games img:hover {
+           transform: scale(1.05); /* Optional zoom on hover */
+        }
+
+          .about-section {
+          padding: 60px 20px;
+          background-color: #0e0e0e;
+          color: #fff;
+          text-align: center;
+        }
+
+           .about-section h2 {
+           font-size: 2.5em;
+           margin-bottom: 10px;
+        }
+
+           .about-section p {
+           font-size: 1.1em;
+           margin-bottom: 40px;
+           max-width: 700px;
+           margin-left: auto;
+           margin-right: auto;
+        }
+
+           .about-content {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+            .about-item {
+             background: #1c1c1c;
+             border-radius: 10px;
+            padding: 20px;
+           width: 300px;
+           text-align: center;
+           box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+           .about-item img {
+           width: 100%;
+           border-radius: 8px;
+           margin-bottom: 15px;
+        }
+
+           .about-item h3 {
+          font-size: 1.3em;
+          margin-bottom: 10px;
+        }
+
+         .about-item p {
+          font-size: 0.95em;
+          color: #ccc;
+        }
+
+         .games-section {
+          padding: 60px 20px;
+          background-color: #121212;
+          color: #fff;
+          text-align: center;
+        }
+
+          .games-section h2 {
+           font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+           .games-section p {
+            font-size: 1.1em;
+            margin-bottom: 40px;
+             max-width: 700px;
+             margin-left: auto;
+             margin-right: auto;
+             color: #ccc;
+        }
+
+             .games {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+            .game-card {
+            background: #1e1e1e;
+            color: #fff;
+             border-radius: 12px;
+             padding: 20px;
+             width: 250px;
+             box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+             text-align: center;
+        }
+        
+             .game-card img {
+              width: 100%;
+              height: 150px;
+              object-fit: cover;
+              border-radius: 8px;
+             margin-bottom: 15px;
+        }
+
+             .game-card h3 {
+              font-size: 1.2em;
+               margin-bottom: 10px;
+        }
+
+              .game-card p {
+              font-size: 0.95em;
+               margin-bottom: 15px;
+               color: #ccc;
+        }
+
+             .game-card button {
+              background-color: #ff3c00;
+             color: #fff;
+             border: none;
+             padding: 10px 20px;
+              border-radius: 6px;
+              cursor: pointer;
+              transition: background 0.3s;
+        }
+
+             .game-card button:hover {
+             background-color: #e63300;
+        }
+
+            .online-section {
+             padding: 60px 20px;
+             background-color: #141414;
+              color: #fff;
+            text-align: center;
+        }
+
+            .online-section h2 {
+             font-size: 2.3em;
+             margin-bottom: 15px;
+        }
+
+            .online-section p {
+             font-size: 1.1em;
+            max-width: 750px;
+            margin: 0 auto 40px;
+             color: #ccc;
+        }
+
+             .online-content {
+             display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+           .online-item {
+            background: #1f1f1f;
+            padding: 20px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+            .online-item img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+           .online-item h3 {
+           font-size: 1.3em;
+           margin-bottom: 10px;
+           color: #fff;
+        }
+
+           .online-item p {
+            font-size: 0.95em;
+            color: #bbb;
+        }
+
+          .reviews-section {
+           padding: 60px 20px;
+           background-color: #111;
+           color: #fff;
+           text-align: center;
+        }
+
+          .reviews-section h2 {
+           font-size: 2.5em;
+           margin-bottom: 40px;
+        }
+
+          .reviews-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+           .review {
+            background: #1c1c1c;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+             .review p {
+             font-style: italic;
+              margin-bottom: 15px;
+              font-size: 1em;
+              color: #ccc;
+        }       
+
+              .review h4 {
+               font-weight: bold;
+               color: #f0a500;
+        }
+
+           .contact-section {
+           background-color: #1e1e2f;
+           padding: 40px 20px;
+          color: #eee;
+          text-align: center;
+          max-width: 600px;
+          margin: 40px auto;
+          border-radius: 8px;
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+          .contact-section h2 {
+           font-size: 2.5em;
+           margin-bottom: 25px;
+           color: #fff;
+        }
+
+             .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+           text-align: left;
+         }
+
+            .contact-form input,
+            .contact-form textarea {
+             padding: 12px 15px;
+             border: none;
+              border-radius: 6px;
+             font-size: 1em;
+             resize: vertical;
+             background-color: #33354d;
+             color: #eee;
+        }
+
+            .contact-form input::placeholder,
+            .contact-form textarea::placeholder {
+             color: #bbb;
+        }
+
+             /* Smaller message box */
+              .contact-form textarea {
+  height: 100px; /* smaller than default */
+  max-height: 150px;
+        }
+
+            .contact-form button {
+           background-color: #4db8ff;
+            color: #1e1e2f;
+           font-weight: 700;
+           padding: 14px;
+           border: none;
+           border-radius: 6px;
+           cursor: pointer;
+          transition: background-color 0.3s ease;
+        }
+
+           .contact-form button:hover {
+             background-color: #82c7ff;
+        }

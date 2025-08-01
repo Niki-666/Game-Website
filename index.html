@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Game Website</title>
+
+  <!-- Font Awesome for social media icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="hero">
+    <nav>
+      <img src="./images/game_logo.png" class="logo" alt="Game Logo">
+      <ul>
+        <li><a href="#home" class="nav-link">Homuue</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#games" class="nav-link">Games</a></li>
+        <li><a href="#online" class="nav-link">Online</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="login.html" class="nav-link">Login</a></li>
+      </ul>
+      <button>More</button>
+    </nav>
+
+    <div class="content">
+      <h2>Play, Compete, <br> Win <span>Game On!</span></h2>
+      <p>
+        Enter the realm of thrilling gameplay. From classics to cutting-edge, our games ignite passion
+        and challenge. Embrace excitement, conquer quests, and redefine gaming greatness with us.
+      </p>
+      <button>Play Now</button>
+      <button class="know_more">Know More</button>
+      <div class="games">
+        <img src="./images/game_a.jpeg" alt="Game A">
+        <img src="./images/game_b.jpeg" alt="Game B">
+        <img src="./images/game_c.jpeg" alt="Game C">
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <h2>About Dei's Game Website</h2>
+    <p>At Dei's Game Website, we bring gamers together. Our mission is to create immersive and unforgettable game experiences that unite players across the world.</p>
+
+    <div class="about-content">
+      <div class="about-item">
+        <img src="./images/multiplayer-photo.jpg" alt="Multiplayer">
+        <h3>Multiplayer Fun</h3>
+        <p>Challenge your friends in real-time multiplayer battles and rise to the top of the leaderboards.</p>
+      </div>
+      <div class="about-item">
+        <img src="./images/strategy-photo.jpg" alt="Strategy Games">
+        <h3>Strategic Gameplay</h3>
+        <p>Sharpen your mind with games that demand tactical thinking and masterful execution.</p>
+      </div>
+      <div class="about-item">
+        <img src="./images/adventure-photo.jpg" alt="Adventure">
+        <h3>Epic Adventures</h3>
+        <p>Embark on story-rich quests that will transport you to fantastic digital worlds.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Games Section -->
+  <section class="games-section" id="games">
+    <h2>Top Games</h2>
+    <p>Discover our most popular and thrilling games. Pick your favorite and start playing!</p>
+
+    <div class="games">
+      <div class="game-card">
+        <img src="./images/game.1.jpg" alt="Action Game">
+        <h3>Action Racer</h3>
+        <p>High-speed racing game full of adrenaline and stunts.</p>
+        <button>Play</button>
+      </div>
+
+      <div class="game-card">
+        <img src="./images/game2.2.jpg" alt="Adventure Game">
+        <h3>Adventures of Tintin</h3>
+        <p>Embark on wild quests through lost temples and traps.</p>
+        <button>Play</button>
+      </div>
+
+      <div class="game-card">
+        <img src="./images/game.3.jpg" alt="Puzzle Game">
+        <h3>Brain Master</h3>
+        <p>Challenge your brain with tricky puzzles and riddles.</p>
+        <button>Play</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Online Section -->
+  <section class="online-section" id="online">
+    <h2>Play Online With Friends</h2>
+    <p>Connect with players worldwide in real-time multiplayer games. Host tournaments, join clans, and climb the global leaderboard from anywhere!</p>
+
+    <div class="online-content">
+      <div class="online-item">
+        <img src="./images/online1.jpg" alt="Online Shooter Game">
+        <h3>Shooter Game</h3>
+        <p>Join matches instantly with players around the world. Team up or go solo!</p>
+      </div>
+      <div class="online-item">
+        <img src="./images/online2.jpg" alt="Game Lobby Screen">
+        <h3>Live Streamer Game</h3>
+        <p>Participate in scheduled live events and win exclusive in-game rewards.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews-section" id="reviews">
+    <h2>What Gamers Say</h2>
+    <div class="reviews-container">
+      <div class="review">
+        <p>"Absolutely love the multiplayer experience! Super smooth and fun!"</p>
+        <h4>- Kwame A.</h4>
+      </div> 
+      <div class="review">
+        <p>"This site is my go-to for strategy games. Highly recommended!"</p>
+        <h4>- Sandra E.</h4>
+      </div>
+      <div class="review">
+        <p>"The adventure games took me on a journey I did not expect. Wow!"</p>
+        <h4>- Michael T.</h4>
+      </div>
+      <div class="review">
+        <p>"Clean design and great content. I'm hooked!"</p>
+        <h4>- Abigail N.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Section (optional placeholder) -->
+  <section id="login" class="login-section">
+    <!-- Your login form can go here -->
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <form action="#" method="post" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Email: <a href="mailto:naadeivictoria@gmail.com">naadeivictoria@gmail.com</a></p>
+      <p>Phone: +233 537534763</p>
+    </div>
+  </section>
+</body>
+</html>
